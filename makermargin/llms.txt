@@ -1,0 +1,22 @@
+# MakerMargin
+
+> MakerMargin: Batch Cost Book for iPhone.
+
+## What happens when the price of wax goes up?
+
+Change the pack price once. Every recipe that uses that material updates, so you can check the cost per finished candle and review retail and wholesale margins. The free plan covers five products and ten materials.
+
+## Help
+
+- [Support](https://onurhanavci.github.io/ios-app-support/makermargin/)
+- [Privacy policy](https://onurhanavci.github.io/ios-app-support/makermargin/privacy/)
+- [Hilfe auf Deutsch](https://onurhanavci.github.io/ios-app-support/makermargin/de/)
+- [Türkçe yardım](https://onurhanavci.github.io/ios-app-support/makermargin/tr/)
+
+## App Store
+
+Free download with optional in-app purchases. Availability and pricing vary by storefront.
+
+- [US](https://apps.apple.com/us/app/makermargin-batch-cost-book/id6853558370)
+- [UK](https://apps.apple.com/gb/app/makermargin-batch-cost-book/id6853558370)
+- [Türkiye](https://apps.apple.com/tr/app/makermargin-batch-cost-book/id6853558370)

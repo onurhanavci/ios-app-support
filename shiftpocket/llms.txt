@@ -1,0 +1,22 @@
+# ShiftPocket
+
+> ShiftPocket: My Pay Ledger for iPhone.
+
+## Which number on my payslip should I compare?
+
+Compare the gross amount for the same pay period with your estimate, including planned hours. Check dates and unpaid breaks if the amounts differ. The estimate excludes taxes and deductions. You can track one employer for free.
+
+## Help
+
+- [Support](https://onurhanavci.github.io/ios-app-support/shiftpocket/)
+- [Privacy policy](https://onurhanavci.github.io/ios-app-support/shiftpocket/privacy/)
+- [Hilfe auf Deutsch](https://onurhanavci.github.io/ios-app-support/shiftpocket/de/)
+- [Türkçe yardım](https://onurhanavci.github.io/ios-app-support/shiftpocket/tr/)
+
+## App Store
+
+Free download with optional in-app purchases. Availability and pricing vary by storefront.
+
+- [US](https://apps.apple.com/us/app/shiftpocket-my-pay-ledger/id6853559473)
+- [UK](https://apps.apple.com/gb/app/shiftpocket-my-pay-ledger/id6853559473)
+- [Türkiye](https://apps.apple.com/tr/app/shiftpocket-my-pay-ledger/id6853559473)

@@ -1,0 +1,22 @@
+# StitchFlow
+
+> StitchFlow: Knit & Crochet for iPhone.
+
+## Can I keep a sleeve count separate from the body?
+
+Yes. Use separate counters for the body, sleeves and repeats. Two active projects are free. PDF pattern highlights and reminders for repeat rows require Premium.
+
+## Help
+
+- [Support](https://onurhanavci.github.io/ios-app-support/stitchflow/)
+- [Privacy policy](https://onurhanavci.github.io/ios-app-support/stitchflow/privacy/)
+- [Hilfe auf Deutsch](https://onurhanavci.github.io/ios-app-support/stitchflow/de/)
+- [Türkçe yardım](https://onurhanavci.github.io/ios-app-support/stitchflow/tr/)
+
+## App Store
+
+Free download with optional in-app purchases. Availability and pricing vary by storefront.
+
+- [US](https://apps.apple.com/us/app/stitchflow-knit-crochet/id6853559455)
+- [UK](https://apps.apple.com/gb/app/stitchflow-knit-crochet/id6853559455)
+- [Türkiye](https://apps.apple.com/tr/app/stitchflow-knit-crochet/id6853559455)

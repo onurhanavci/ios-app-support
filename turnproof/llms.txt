@@ -1,0 +1,22 @@
+# TurnProof
+
+> TurnProof: Cleaning Reports for iPhone.
+
+## What does a cleaning report show the host?
+
+The PDF groups tasks, findings and photos by room. Times show when items were added in the app. They cannot establish when a photo was taken. The free plan includes one property and three completed reports per calendar month.
+
+## Help
+
+- [Support](https://onurhanavci.github.io/ios-app-support/turnproof/)
+- [Privacy policy](https://onurhanavci.github.io/ios-app-support/turnproof/privacy/)
+- [Hilfe auf Deutsch](https://onurhanavci.github.io/ios-app-support/turnproof/de/)
+- [Türkçe yardım](https://onurhanavci.github.io/ios-app-support/turnproof/tr/)
+
+## App Store
+
+Free download with optional in-app purchases. Availability and pricing vary by storefront.
+
+- [US](https://apps.apple.com/us/app/turnproof-cleaning-reports/id6853559282)
+- [UK](https://apps.apple.com/gb/app/turnproof-cleaning-reports/id6853559282)
+- [Türkiye](https://apps.apple.com/tr/app/turnproof-cleaning-reports/id6853559282)

@@ -1,0 +1,22 @@
+# LessonPocket
+
+> LessonPocket: Tutor Ledger for iPhone.
+
+## How many prepaid lessons does my student have left?
+
+With Premium, mark attendance to use a package credit. Cancel the lesson to reverse it. Record payments separately. The free plan tracks attendance and manual payments for up to three students.
+
+## Help
+
+- [Support](https://onurhanavci.github.io/ios-app-support/lessonpocket/)
+- [Privacy policy](https://onurhanavci.github.io/ios-app-support/lessonpocket/privacy/)
+- [Hilfe auf Deutsch](https://onurhanavci.github.io/ios-app-support/lessonpocket/de/)
+- [Türkçe yardım](https://onurhanavci.github.io/ios-app-support/lessonpocket/tr/)
+
+## App Store
+
+Free download with optional in-app purchases. Availability and pricing vary by storefront.
+
+- [US](https://apps.apple.com/us/app/lessonpocket-tutor-ledger/id6853546775)
+- [UK](https://apps.apple.com/gb/app/lessonpocket-tutor-ledger/id6853546775)
+- [Türkiye](https://apps.apple.com/tr/app/lessonpocket-tutor-ledger/id6853546775)

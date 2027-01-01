@@ -1,0 +1,22 @@
+# Side Mission
+
+> Side Mission: Party Game for iPhone.
+
+## Can three people play Side Mission with one phone?
+
+Yes. A group of 3 to 12 shares one iPhone. Everyone sees the same scenario, then each player privately reads a different idea to work into the discussion. Friends includes 75 free missions.
+
+## Help
+
+- [Support](https://onurhanavci.github.io/ios-app-support/side-mission/)
+- [Privacy policy](https://onurhanavci.github.io/ios-app-support/side-mission/privacy/)
+- [Hilfe auf Deutsch](https://onurhanavci.github.io/ios-app-support/side-mission/de/)
+- [Türkçe yardım](https://onurhanavci.github.io/ios-app-support/side-mission/tr/)
+
+## App Store
+
+Free download with optional in-app purchases. Availability and pricing vary by storefront.
+
+- [US](https://apps.apple.com/us/app/side-mission-party-game/id6853511778)
+- [UK](https://apps.apple.com/gb/app/side-mission-party-game/id6853511778)
+- [Türkiye](https://apps.apple.com/tr/app/side-mission-party-game/id6853511778)
